@@ -1,0 +1,6 @@
+[INFO] 2026-12-04T10:28:40.968977200Z - This message goes to both console and file
+[ERROR] 2026-12-04T10:28:40.989496600Z - This error also goes to both destinations
+[INFO] 2026-12-04T10:40:21.899180500Z - This message goes to both console and file
+[ERROR] 2026-12-04T10:40:21.913217400Z - This error also goes to both destinations
+[INFO] 2026-12-04T10:40:35.376454800Z - This message goes to both console and file
+[ERROR] 2026-12-04T10:40:35.388914200Z - This error also goes to both destinations
